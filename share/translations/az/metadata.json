@@ -1,0 +1,22 @@
+{
+  "code": "az",
+  "name": "Azerbaijani",
+  "locale": "az_AZ",
+  "translators": [
+    {
+      "name": "Dmytro Nikitiuk"
+    },
+    {
+      "name": "Elsevar Abbasov"
+    },
+    {
+      "name": "Eldar Velibekov",
+      "github": "welibekov"
+    },
+    {
+      "name": "Alikamran Rzayev",
+      "github": "alik-r"
+    }
+  ],
+  "full_translation": true
+}

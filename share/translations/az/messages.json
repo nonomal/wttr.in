@@ -1,0 +1,9 @@
+{
+  "NOT_FOUND_MESSAGE": "\nYerləşdiyiniz məkanı müəyyən edə bilmədik,\nona görə də sizi planetin daimi məskunlaşmış\nən soyuq yerlərindən biri olan Oymyakona gətirdik.\nÜmid edirik ki, sizdə hava daha yaxşıdır!\n",
+  "UNKNOWN_LOCATION": "Naməlum məkan",
+  "LOCATION": "Məkan",
+  "CAPACITY_LIMIT_REACHED": "\nTəəssüf ki, hazırda hava xidmətinə sorğu limitimiz tükənmək üzrədir.\nBudur, standart şəhər üçün hava proqnozu (necə göründüyünü göstərmək üçün).\nYeni sorğular imkan düşən kimi əlçatan olacaq.\nYeniliklər üçün https://x.com/igor_chubin hesabını izləyə bilərsiniz.\n======================================================================================\n",
+  "NEW_FEATURE": "Yeni imkan: istənilən dildə məkan adları \u001b[92mwttr.in/станция+Восток\u001b[0m (UTF-8 ilə) və məkan axtarışı \u001b[92mwttr.in/~Kilimanjaro\u001b[0m (sadəcə əvvəlinə ~ əlavə edin)",
+  "FOLLOW_ME": "wttr.in yenilikləri üçün \u001b[46m\u001b[30m@igor_chubin\u001b[0m hesabını izləyin",
+  "CAPTION_WEATHER_REPORT_FOR": "Hava proqnozu:"
+}
